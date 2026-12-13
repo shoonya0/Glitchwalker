@@ -1,4 +1,4 @@
-# Go-Game (Pirate Adventure)
+# Glitchwalker
 
 2D side-scrolling platformer built from scratch on Ebitengine. Stack: Go 1.24 (module
 `player`), Ebitengine v2.9, `go:embed` assets. Platforms: Windows desktop (native) and

@@ -1,4 +1,4 @@
-# Go-Game (Pirate Adventure): docs index
+# Glitchwalker: docs index
 
 Linked from CLAUDE.md. This page is a table of contents: one line per doc or feature, no
 detail. Read top-down and stop as soon as you have what the task needs.

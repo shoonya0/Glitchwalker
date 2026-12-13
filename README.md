@@ -1,8 +1,8 @@
-# Pirate Adventure
+# Glitchwalker
 
 **▶ [Play in browser](https://go-game-dfjz.onrender.com)** (free hosting: the first load takes about 30 s to wake the server)
 
-[![ci](https://github.com/shoonya0/Go-Game/actions/workflows/ci.yml/badge.svg)](https://github.com/shoonya0/Go-Game/actions/workflows/ci.yml)
+[![ci](https://github.com/shoonya0/Glitchwalker/actions/workflows/ci.yml/badge.svg)](https://github.com/shoonya0/Glitchwalker/actions/workflows/ci.yml)
 
 A 2D side-scrolling platformer built from scratch in Go on
 [Ebitengine](https://ebitengine.org/). It runs as a native Windows game and in the browser
