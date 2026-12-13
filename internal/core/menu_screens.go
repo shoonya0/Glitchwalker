@@ -65,7 +65,7 @@ func NewScreens(w, h int, canQuit bool) *Screens {
 	}
 	s := &Screens{
 		Current:  ScreenTitle,
-		title:    NewMenu(w, h, "PIRATE ADVENTURE", labels...),
+		title:    NewMenu(w, h, "GLITCHWALKER", labels...),
 		confirm:  NewMenu(w, h, "OVERWRITE SAVE?", "No", "Yes"),
 		settings: NewMenu(w, h, "SETTINGS", "", labelHowToPlay, "Back"),
 		pause:    NewMenu(w, h, "PAUSED", "Resume", labelSettings, "Main Menu"),

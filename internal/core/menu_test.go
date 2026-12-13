@@ -7,7 +7,7 @@ import (
 )
 
 func testMenu() *Menu {
-	return NewMenu(1360, 768, "PIRATE ADVENTURE", "New Game", "Continue", "Settings", "Quit")
+	return NewMenu(1360, 768, "GLITCHWALKER", "New Game", "Continue", "Settings", "Quit")
 }
 
 // center returns the middle of item i's box, as a screen point.
