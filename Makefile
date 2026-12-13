@@ -25,7 +25,7 @@ serve: build-wasm
 
 ## build the production container image
 docker:
-	docker build -t go-game .
+	docker build -t glitchwalker .
 
 ## remove build artifacts
 clean:

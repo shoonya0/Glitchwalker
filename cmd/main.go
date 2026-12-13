@@ -388,7 +388,7 @@ func (g *Game) Layout(outsideWidth, outsideHeight int) (int, int) {
 
 func main() {
 	ebiten.SetWindowSize(screenWidth, screenHeight)
-	ebiten.SetWindowTitle("Pirate Adventure")
+	ebiten.SetWindowTitle("Glitchwalker")
 
 	if err := ebiten.RunGame(NewGame()); err != nil {
 		log.Fatal(err)

@@ -15,7 +15,7 @@ current level's one from the server at `/levels/<level>/background/<file>`
 | `make build`     | Native binary → `bin/game`                         |
 | `make build-wasm`| WebAssembly bundle → `web/game.wasm` + `wasm_exec.js` |
 | `make serve`     | Build wasm, then serve `./web` on `:8080`          |
-| `make docker`    | Production container image `go-game`               |
+| `make docker`    | Production container image `glitchwalker`              |
 
 ### Windows (PowerShell)
 

@@ -1,8 +1,9 @@
 # Main menu: state
 
-## Now (updated 2026-10-27 at `56e3e22`, V1.0)
+## Now (updated 2026-12-13 at `ab5f9d7`, rename)
 
 - **Status:** 🟢 increment 4 (How to Play) merged to `main` (PR #36); the game is tagged v1.0, the last push for now
+- **Rename (2026-12-13):** the title menu and window title say GLITCHWALKER now (`ab5f9d7`); no behaviour change
 - **Current task:** none; candidates in tasks.md (real audio, reuse the World's levels)
 - **Stopped at:** the user checked How to Play in game; "V1.0" means the version on the board and a `v1.0` git tag
 - **Open questions / blockers:** the rules page says nothing about enemies guarding or reach (enemy-types D11, now merged): add a line in the next version

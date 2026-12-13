@@ -1,8 +1,9 @@
 # UI buttons: state
 
-## Now (updated 2026-10-27 at `41faa1a`)
+## Now (updated 2026-12-13 at `ab5f9d7`, rename)
 
 - **Status:** ✅ done, merged to `main` in PR #27 (`8c93d3b`), branch deleted. Tasks 1–6 done
+- **Rename (2026-12-13):** the title menu and window title say GLITCHWALKER now (`ab5f9d7`); no behaviour change
 - **Current task:** none. Leftovers in [tasks.md](./tasks.md) "Later" (native window check, crop the sheet)
 - **Stopped at:** feature complete; the user checked it in game; web build screenshots in
   `_docs/evidence/ui-buttons-*.png` (untracked like the other evidence)

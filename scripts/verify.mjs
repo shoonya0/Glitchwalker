@@ -46,7 +46,7 @@ const SLOW = [
   { name: 'build (native)', cmd: ['go', 'build', './...'] },
   {
     name: 'build (wasm)',
-    cmd: ['go', 'build', '-ldflags=-s -w', '-o', join(tmpdir(), 'go-game-verify.wasm'), './cmd'],
+    cmd: ['go', 'build', '-ldflags=-s -w', '-o', join(tmpdir(), 'glitchwalker-verify.wasm'), './cmd'],
     env: { GOOS: 'js', GOARCH: 'wasm' },
   },
   { name: 'lint (full, advisory)', cmd: lint ? [lint, 'run', '--issues-exit-code=0', './...'] : null, missing: lintMissing },

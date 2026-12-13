@@ -16,7 +16,7 @@ other status is final.
 | Platforms (CI matrix) | Web (WASM), Windows desktop → `ubuntu-latest`, `windows-latest` |
 | Depth | Full |
 | Methodology plugin | none (playbook loop) |
-| Hosting | GitHub (`shoonya0/Go-Game`) |
+| Hosting | GitHub (`shoonya0/Glitchwalker`, renamed from `Go-Game` 2026-12-13) |
 | Setup branch | `chore/ai-harness` (from `main` @ `91400c1`) |
 | Verify command | `node scripts/verify.mjs` (full: `--full`) |
 
